@@ -9,7 +9,7 @@
         }
     </style>
 </head>
-<body>
+<body style = "background-color: lightyellow">
     <h1>Expense Tracker</h1>
 
     <table>
@@ -26,6 +26,15 @@
             <td>Coffee</td>
             <td>9</td>
             <td>50</td>
+        </tr>
+        <tr>
+            <td rowspan="2"> 
+                <button onclick="AddExpense"> Add Expense</button>    
+            </td>
+
+            <td colspan="2"> 
+                <button onclick="SaveToCSV"> Save To CSV </td>
+            
         </tr>
     </table>
     <p>Total Expenses: $25.49</p>
